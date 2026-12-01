@@ -97,8 +97,8 @@ Oggetto: Proposta di manoscritto – «Chi apre perde», romanzo inedito
 Allegati: manoscritto · sinossi · nota biografica
 
 Gentile redazione di [editore],
-vi propongo in lettura «Chi apre perde», il mio primo romanzo, inedito, di circa 121.000 battute.
-«Mi sto ammazzando, Stefano.» Quando il suo migliore amico gli telefona per dirgli questo, Stefano promette di arrivare in quaranta minuti e parte. Il romanzo è quella corsa in macchina, tra code, un trattore in salita e i ricordi di un'amicizia lunga quarant'anni fatta di partite, battute e cose mai dette. È una storia sull'amicizia maschile e sulla difficoltà di chiedere aiuto, raccontata con ironia.
+vi propongo in lettura «Chi apre perde», il mio primo romanzo, inedito, di circa 120.400 battute spazi inclusi.
+«Mi sto ammazzando, Stefano.» Quando il suo migliore amico gli telefona per dirgli questo, Stefano promette di arrivare in quaranta minuti e parte. Il romanzo è quella corsa in macchina: mentre la strada non finisce mai, tornano i ricordi di un'amicizia lunga quarant'anni fatta di partite, battute e cose mai dette. È una storia sull'amicizia maschile e sulla difficoltà di chiedere aiuto, raccontata con ironia.
 In allegato trovate il manoscritto completo, la sinossi e una breve nota biografica.
 Vi ringrazio per l'attenzione e resto a disposizione.
 Cordiali saluti,
@@ -140,3 +140,4 @@ Proposta del 27/11: sab 28/11 «Su un letto di bombe» → La Gazzetta dei Racco
 ## 30/11 – Ricerca del prossimo editore (per martedì 1/12)
 Da qui i siti degli editori non si aprono (rete). Ricerca web: Voland ha SOSPESO le valutazioni (solo traduzioni); Neri Pozza solo cartaceo (o il Premio Neri Pozza); Arkadia (info@arkadiaeditore.it, dato vecchio del 2012) e Les Flâneurs non verificati. Elenchi web recenti: Transeuropa (info@transeuropaedizioni.it, sinossi + scheda biografica), NeP Edizioni (info@nepedizioni.com, manoscritto + sinossi max 2000 battute + biografia), Nuova Narrativa Italiana (manoscritti@nuovanarrativaitaliana.it, 3 PDF), Gemma Edizioni, Edizioni GFE. ESCLUSI per prudenza: Il Seme Bianco e Ciesse (rischio editoria a pagamento), Castelvecchi (gruppo Lit con Elliot). Proposta per l'1/12: **Transeuropa** (storico editore letterario indipendente), solo dopo che l'allenatore ha controllato dal telefono la pagina ufficiale (indirizzo e nessun contributo economico). Riserva: NeP Edizioni.
 - **1/12 Transeuropa verificato dall'allenatore (screenshot del sito, `materiale/da-classificare/transeuropa-invio-manoscritti-2026-12-01.png`)**: narrativa solo INTEGRALE (niente estratti) a info@transeuropaedizioni.it + breve notizia bio-bibliografica in terza persona + sinossi + numero di battute spazi inclusi (collana Transeuropa Lab, max 240 pagine da 1800 battute). Romanzo: circa 120.400 battute spazi inclusi (testo dal Prologo alla fine).
+- **1/12 (allenatore)**: nella mail tolto il «trattore in salita» (a chi non conosce il libro non dice niente): nuova frase «mentre la strada non finisce mai, tornano i ricordi…». Da usare per tutti gli invii.
