@@ -55,6 +55,7 @@ Link: https://claude.ai/artifact/EKfDgDMAxM81HJDnYVNnM3 — letto il 2/11; il 2/
 ## Registro degli invii
 | Data | A chi | Come | Risposta |
 |---|---|---|---|
+| 28/11-1/12/2026 (confermato dall'allenatore l'1/12) | Hacca | email a info@hacca.it con la VERSIONE NUOVA (PDF dell'autore, sua impaginazione, 80 pagine, senza pagina del copyright), sinossi e nota biografica | nessun termine noto: senza risposta entro 6 mesi (giugno 2027) è un no |
 | 24/11/2026 | Fernandel | email a fernandel@fernandel.it con presentazione, incipit in Word (Prologo + Capitolo 1, 19.751 battute), sinossi e nota biografica; offerto il manoscritto completo su richiesta (confermato dall'allenatore) | nessun termine indicato: senza risposta entro 6 mesi (24/5/2027) lo consideriamo un no |
 | 21/11/2026 | Nutrimenti | email a manoscritti@nutrimenti.net con presentazione, ESTRATTO (pp. 1-13: Prologo + Capitolo 1, ~20.000 battute), sinossi e nota biografica; offerto il manoscritto completo su richiesta (confermato dall'allenatore il 22/11) | senza risposta entro 3 mesi (21/2/2027) è un no |
 | 17/11/2026 mattina | Laurana | primo invio a manoscritti@laurana.it NON consegnato (casella piena, «user is over quota», ma risposta automatica arrivata); rinviato lo stesso giorno a info@laurana.it (indirizzo previsto dalla pagina contatti) con la stessa mail + nota sulla casella piena; allegati manoscritto PDF, sinossi, nota biografica | senza risposta entro 6 mesi (maggio 2027) è un no |
@@ -122,6 +123,7 @@ Silenzio entro la data = no. Non si scrive mai per sollecitare. Dopo un no l'edi
 | 10/5/2027 | Baldini+Castoldi | 10/11/2026 | 6 mesi |
 | 17/5/2027 | Laurana | 17/11/2026 (info@) | 6 mesi |
 | 24/5/2027 | Fernandel | 24/11/2026 | nessun termine ufficiale: 6 mesi per prudenza |
+| 1/6/2027 | Hacca | 28/11-1/12/2026 | nessun termine noto: 6 mesi per prudenza |
 
 ## Racconti (24/11/2026) – testi NON nel repository (inediti)
 - «La guerra in tasca»: circa 12.500 battute, 2.100 parole (Samuele a Firenze e Reza sotto le bombe; l'abitudine alla guerra vista dal telefono). Il PDF esportato da Pages perde le legature «fi/fl» (es. «nestra», «glia»): da rifare dal file originale prima di ogni invio.
