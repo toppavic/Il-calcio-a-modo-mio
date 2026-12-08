@@ -55,6 +55,7 @@ Link: https://claude.ai/artifact/EKfDgDMAxM81HJDnYVNnM3 — letto il 2/11; il 2/
 ## Registro degli invii
 | Data | A chi | Come | Risposta |
 |---|---|---|---|
+| 8/12/2026 mattina | Edizioni GFE | email a manoscritti@edizionigfe.it con PDF dell'autore (senza pagina del copyright), sinossi, nota biografica; indice e pubblico nel testo | entro 60 giorni, poi = non selezionata (6/2/2027) |
 | 5/12/2026 mattina | NeP Edizioni | email a info@nepedizioni.com, oggetto «MANOSCRITTO – Chi apre perde – Matteo Falleri», versione nuova (PDF dell'autore, 80 pagine), sinossi e nota biografica | rispondono entro 30-60 giorni solo se interessati: nessuna risposta entro il 4/2/2027 = no |
 | 1/12/2026 mattina | Transeuropa | email a info@transeuropaedizioni.it (regole verificate dall'allenatore sul sito: manoscritto integrale, nota bio in terza persona, sinossi, battute) con la versione nuova (PDF dell'autore, 80 pagine), sinossi e nota biografica; nella mail 120.400 battute spazi inclusi | nessun termine indicato: senza risposta entro 6 mesi (1/6/2027) è un no |
 | 28/11-1/12/2026 (confermato dall'allenatore l'1/12) | Hacca | email a info@hacca.it con la VERSIONE NUOVA (PDF dell'autore, sua impaginazione, 80 pagine, senza pagina del copyright), sinossi e nota biografica | nessun termine noto: senza risposta entro 6 mesi (giugno 2027) è un no |
@@ -128,6 +129,7 @@ Silenzio entro la data = no. Non si scrive mai per sollecitare. Dopo un no l'edi
 | 1/6/2027 | Hacca | 28/11-1/12/2026 | nessun termine noto: 6 mesi per prudenza |
 | 1/6/2027 | Transeuropa | 1/12/2026 | nessun termine noto: 6 mesi per prudenza |
 | 4/2/2027 | NeP Edizioni | 5/12/2026 | 30-60 giorni, solo se interessati (sito ufficiale) |
+| 6/2/2027 | Edizioni GFE | 8/12/2026 | 60 giorni (sito ufficiale) |
 
 ## Racconti (24/11/2026) – testi NON nel repository (inediti)
 - «La guerra in tasca»: circa 12.500 battute, 2.100 parole (Samuele a Firenze e Reza sotto le bombe; l'abitudine alla guerra vista dal telefono). Il PDF esportato da Pages perde le legature «fi/fl» (es. «nestra», «glia»): da rifare dal file originale prima di ogni invio.
@@ -150,3 +152,4 @@ Da qui i siti degli editori non si aprono (rete). Ricerca web: Voland ha SOSPESO
 - **8/12 Gemma Edizioni verificata dall'allenatore** (gemmaedizioni.it/manoscritti): NON a pagamento, «nessun contributo verrà richiesto all'autore» (editing, bozze, copertina, ISBN, promozione a carico dell'editore). Romanzi: sinossi dettagliata con il finale (max 2 cartelle) + estratto di 30 cartelle; SOLO file Word (.doc); oggetto con la collana (NARRATIVA); dati anagrafici e contatti (nome, cognome, indirizzo, telefono, mail) nella mail e nel frontespizio; risposta entro 6 mesi solo se interessati. Estratto proposto: Prologo + capitoli 1-2 (~40.700 battute, ~23 cartelle; con il cap. 3 sarebbero 34), esportato in Word da Pages dall'autore (sua impaginazione). Sinossi e nota in .docx preparate da Claude.
 - **8/12 Gemma NON inviata**: richiede Word esportato da Pages; l'allenatore non trova il file Pages della versione nuova (il PDF del 28/11 si chiama «Chi apre perde pdf»; in Pages sul telefono c'è solo il file del 9/11, vecchio) e il Word ricostruito da Claude non gli piace. Gemma resta in lista per quando è al Mac. Da ora scegliere editori che accettano il PDF.
 - **8/12 Edizioni GFE verificata dall'allenatore**: manoscritti@edizionigfe.it con sinossi, indice, estratti significativi, nota biografica, contatti e pubblico di riferimento; risposta entro 60 giorni, poi = non selezionata. Si dichiarano contro l'editoria a pagamento, ma nel contratto l'autore «può acquistare copie… non vincolante»: se mai arrivasse un contratto, NON accettare acquisti di copie.
+- **8/12 (allenatore)**: la sinossi attuale non gli piace (dettagli come il trattore e il gatto). Claude propone una sinossi nuova più essenziale: da approvare prima di usarla.
