@@ -55,6 +55,7 @@ Link: https://claude.ai/artifact/EKfDgDMAxM81HJDnYVNnM3 — letto il 2/11; il 2/
 ## Registro degli invii
 | Data | A chi | Come | Risposta |
 |---|---|---|---|
+| 9/12/2026 pomeriggio | Onda D'Urto Edizioni | email a manoscritti@ondadurtoedizioni.com con PDF dell'autore (senza copyright), SINOSSI NUOVA, nota biografica | rispondono sempre entro 60 giorni (7/2/2027) |
 | 8/12/2026 mattina | Edizioni GFE | email a manoscritti@edizionigfe.it con PDF dell'autore (senza pagina del copyright), sinossi, nota biografica; indice e pubblico nel testo | entro 60 giorni, poi = non selezionata (6/2/2027) |
 | 5/12/2026 mattina | NeP Edizioni | email a info@nepedizioni.com, oggetto «MANOSCRITTO – Chi apre perde – Matteo Falleri», versione nuova (PDF dell'autore, 80 pagine), sinossi e nota biografica | rispondono entro 30-60 giorni solo se interessati: nessuna risposta entro il 4/2/2027 = no |
 | 1/12/2026 mattina | Transeuropa | email a info@transeuropaedizioni.it (regole verificate dall'allenatore sul sito: manoscritto integrale, nota bio in terza persona, sinossi, battute) con la versione nuova (PDF dell'autore, 80 pagine), sinossi e nota biografica; nella mail 120.400 battute spazi inclusi | nessun termine indicato: senza risposta entro 6 mesi (1/6/2027) è un no |
@@ -130,6 +131,7 @@ Silenzio entro la data = no. Non si scrive mai per sollecitare. Dopo un no l'edi
 | 1/6/2027 | Transeuropa | 1/12/2026 | nessun termine noto: 6 mesi per prudenza |
 | 4/2/2027 | NeP Edizioni | 5/12/2026 | 30-60 giorni, solo se interessati (sito ufficiale) |
 | 6/2/2027 | Edizioni GFE | 8/12/2026 | 60 giorni (sito ufficiale) |
+| 7/2/2027 | Onda D'Urto | 9/12/2026 | 60 giorni, rispondono anche in caso di no |
 
 ## Racconti (24/11/2026) – testi NON nel repository (inediti)
 - «La guerra in tasca»: circa 12.500 battute, 2.100 parole (Samuele a Firenze e Reza sotto le bombe; l'abitudine alla guerra vista dal telefono). Il PDF esportato da Pages perde le legature «fi/fl» (es. «nestra», «glia»): da rifare dal file originale prima di ogni invio.
