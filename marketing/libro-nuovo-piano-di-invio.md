@@ -101,7 +101,7 @@ Oggetto: Proposta di manoscritto – «Chi apre perde», romanzo inedito
 Allegati: manoscritto · sinossi · nota biografica
 
 Gentile redazione di [editore],
-vi propongo in lettura «Chi apre perde», il mio primo romanzo, inedito, di circa 120.400 battute spazi inclusi.
+vi propongo in lettura «Chi apre perde», il mio nuovo romanzo, inedito, di circa 120.400 battute spazi inclusi.
 «Mi sto ammazzando, Stefano.» Quando il suo migliore amico gli telefona per dirgli questo, Stefano promette di arrivare in quaranta minuti e parte. Il romanzo è quella corsa in macchina: mentre la strada non finisce mai, tornano i ricordi di un'amicizia lunga quarant'anni fatta di partite, battute e cose mai dette. È una storia sull'amicizia maschile e sulla difficoltà di chiedere aiuto, raccontata con ironia.
 In allegato trovate il manoscritto completo, la sinossi e una breve nota biografica.
 Vi ringrazio per l'attenzione e resto a disposizione.
@@ -170,3 +170,4 @@ Da qui i siti degli editori non si aprono (rete). Ricerca web: Voland ha SOSPESO
 - **11/12 dati nuovi per la biografia (dall'allenatore e dalla moglie)**: nel 2008 ha pubblicato «Era solo uno sguardo»; nel 2026 secondo premio sezione racconti al concorso Lagunando (Cavallino-Treporti, premiazione a fine settembre). Titolo del racconto premiato e editore del 2008 da confermare. Da aggiungere a nota-biografica per i prossimi invii.
 - **11/12 Lagunando confermato** (video intervista di Editoriale Unicorn, 2/10/2026): Matteo Falleri secondo classificato nella sezione «Orti dei Dogi» (racconti) del Concorso internazionale di poesia e narrativa inedita Lagunando 2026, X edizione. Screenshot in materiale/da-classificare/.
 - Titolo del racconto premiato a Lagunando 2026: **«Appunti da un tempo che non aveva istruzioni»** (dall'allenatore, 11/12).
+- **11/12 NOTA BIOGRAFICA NUOVA approvata**: con «Era solo uno sguardo» (romanzo, 2008; NON citare l'editore Robin, che era a pagamento), «Gli Imbattibili» (2026), secondo posto a Lagunando 2026. «Chi apre perde» è il suo NUOVO romanzo, non il primo: nelle mail scrivere «il mio nuovo romanzo».
