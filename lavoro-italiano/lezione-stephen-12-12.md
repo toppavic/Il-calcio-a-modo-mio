@@ -9,7 +9,7 @@ Vorrebbe 5 lezioni al mese.
 1. Accoglienza (5') – «Ciao Stephen! Io sono Matteo, sono di Firenze… anzi, di Firenze vera!» Da dove ti colleghi? Che ore sono lì?
 2. Capire lui (10') – Perché il fiorentino? È stato a Firenze? Cosa legge? Quanto italiano studia e come.
 3. La gorgia (15') – spiegare con esempi lenti, lui ripete:
-   - la c tra due vocali diventa un soffio: «la casa» → «la hasa», «una Coca-Cola» → «una Hoha-Hola», «ho capito» → «ho hapito»;
+   - la c diventa un soffio quando sta tra due vocali, anche tra due parole (se la parola prima finisce con una vocale; dopo un, il, per, con resta c): «la casa» → «la hasa», «una Coca-Cola» → «una Hoha-Hola», «ho capito» → «ho hapito»;
    - la t e la p si ammorbidiscono: «andato» → «andaho» (leggero), «i capelli» → «i hapelli»;
    - «la cena» suona quasi «la scena», «la gente» quasi «la jente» (alla francese);
    - frasi da provare: «Icché tu fai?» (Cosa fai?) · «Mi garba» (Mi piace) · «Il mi' babbo» (Mio padre) · «Un c'è punto» (Non c'è niente) · «Bimbo/bimba» (bambino).
