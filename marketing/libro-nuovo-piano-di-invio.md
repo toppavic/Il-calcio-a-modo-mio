@@ -58,6 +58,7 @@ Link: https://claude.ai/artifact/EKfDgDMAxM81HJDnYVNnM3 — letto il 2/11; il 2/
 | 9/12/2026 pomeriggio | Onda D'Urto Edizioni | email a manoscritti@ondadurtoedizioni.com con PDF dell'autore (senza copyright), SINOSSI NUOVA, nota biografica | rispondono sempre entro 60 giorni (7/2/2027) |
 | 8/12/2026 mattina | Edizioni GFE | email a manoscritti@edizionigfe.it con PDF dell'autore (senza pagina del copyright), sinossi, nota biografica; indice e pubblico nel testo | entro 60 giorni, poi = non selezionata (6/2/2027) |
 | 5/12/2026 mattina | NeP Edizioni | email a info@nepedizioni.com, oggetto «MANOSCRITTO – Chi apre perde – Matteo Falleri», versione nuova (PDF dell'autore, 80 pagine), sinossi e nota biografica | rispondono entro 30-60 giorni solo se interessati: nessuna risposta entro il 4/2/2027 = no |
+| 12/12/2026 mattina | Coda di Volpe | email a manoscritti@codadivolpe.it, oggetto «Proposta di manoscritto – Chi apre perde, romanzo inedito», PDF dell'autore (80 pagine), sinossi nuova e nota biografica nuova; romanzo forse valutato dalla collana «in breve» (romanzi brevi fino a 130 cartelle) | silenzio entro il 12/3/2027 = no |
 | 1/12/2026 mattina | Transeuropa | email a info@transeuropaedizioni.it (regole verificate dall'allenatore sul sito: manoscritto integrale, nota bio in terza persona, sinossi, battute) con la versione nuova (PDF dell'autore, 80 pagine), sinossi e nota biografica; nella mail 120.400 battute spazi inclusi | nessun termine indicato: senza risposta entro 6 mesi (1/6/2027) è un no |
 | 28/11-1/12/2026 (confermato dall'allenatore l'1/12) | Hacca | email a info@hacca.it con la VERSIONE NUOVA (PDF dell'autore, sua impaginazione, 80 pagine, senza pagina del copyright), sinossi e nota biografica | nessun termine noto: senza risposta entro 6 mesi (giugno 2027) è un no |
 | 24/11/2026 | Fernandel | email a fernandel@fernandel.it con presentazione, incipit in Word (Prologo + Capitolo 1, 19.751 battute), sinossi e nota biografica; offerto il manoscritto completo su richiesta (confermato dall'allenatore) | nessun termine indicato: senza risposta entro 6 mesi (24/5/2027) lo consideriamo un no |
@@ -132,6 +133,7 @@ Silenzio entro la data = no. Non si scrive mai per sollecitare. Dopo un no l'edi
 | 4/2/2027 | NeP Edizioni | 5/12/2026 | 30-60 giorni, solo se interessati (sito ufficiale) |
 | 6/2/2027 | Edizioni GFE | 8/12/2026 | 60 giorni (sito ufficiale) |
 | 7/2/2027 | Onda D'Urto | 9/12/2026 | 60 giorni, rispondono anche in caso di no |
+| 12/3/2027 | Coda di Volpe | 12/12/2026 | 3 mesi (sito ufficiale), rispondono anche in caso di no; non a pagamento |
 
 ## Racconti (24/11/2026) – testi NON nel repository (inediti)
 - «La guerra in tasca»: circa 12.500 battute, 2.100 parole (Samuele a Firenze e Reza sotto le bombe; l'abitudine alla guerra vista dal telefono). Il PDF esportato da Pages perde le legature «fi/fl» (es. «nestra», «glia»): da rifare dal file originale prima di ogni invio.
